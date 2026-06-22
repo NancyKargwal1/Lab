@@ -6,7 +6,7 @@ pipeline {
         stage('Git Checkout') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/USERNAME/mlops-demo.git'
+                url: 'https://github.com/NancyKargwal1/Lab.git'
             }
         }
 
